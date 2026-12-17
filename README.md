@@ -13,6 +13,9 @@ midnight text from a pillow to `/output/entry.txt` (or
 
 > Stop hugging me only after your ex texts. I'm a pillow, not a rebound with stuffing.
 
+Validation also checks the pillow stays in character and that the
+midnight-text setup and stuffing punchline both survive any edit.
+
 Run it with:
 
 ```sh

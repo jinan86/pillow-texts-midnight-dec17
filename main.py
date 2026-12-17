@@ -27,6 +27,8 @@ def validate(entry: str) -> None:
         raise ValueError("entry must keep the pillow in character")
     if "stuffing" not in entry.lower():
         raise ValueError("entry must land the stuffing punchline")
+    if "ex texts" not in entry.lower():
+        raise ValueError("entry must keep the midnight-text setup")
 
 
 def main() -> None:
